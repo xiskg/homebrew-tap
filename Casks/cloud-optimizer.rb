@@ -1,6 +1,6 @@
 cask "cloud-optimizer" do
-  version "1.1.1"
-  sha256 "787101399b03878c8d6af3c0434f7d939e9cc7a12a86509ca6715f451d02bfdd"
+  version "1.2.0"
+  sha256 "02cffc3ec26951f3e0b5ea28ea73aa8f1481a187e96f5e6d12a16dee7ccdbd8c"
 
   url "https://github.com/xiskg/cloud-optimizer/releases/download/v#{version}/CloudOptimizer_v#{version}.zip"
   name "Cloud Optimizer"
