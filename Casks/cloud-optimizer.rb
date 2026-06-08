@@ -1,8 +1,8 @@
 cask "cloud-optimizer" do
-  version "1.1.0"
-  sha256 "31022c9d4cbe97b74a9ec0861a5a4f338b21e4bf48055318057e06c66e7c4ab9"
+  version "1.1.1"
+  sha256 "787101399b03878c8d6af3c0434f7d939e9cc7a12a86509ca6715f451d02bfdd"
 
-  url "https://github.com/xiskg/cloud-optimizer/releases/download/v#{version}/CloudOptimizer_v1.1.0.zip"
+  url "https://github.com/xiskg/cloud-optimizer/releases/download/v#{version}/CloudOptimizer_v#{version}.zip"
   name "Cloud Optimizer"
   desc "Reduce Wi-Fi latency for cloud gaming by suspending rapportd and AWDL"
   homepage "https://github.com/xiskg/cloud-optimizer"
